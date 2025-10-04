@@ -1,0 +1,17 @@
+{
+  "name": "repl",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "//dev": "custom watcher - is the fastest and least resource-greedy, but lacks support for rel ts imports",
+    "dev": "node watchCustom.mjs",
+    "//dev1": "tsx: cleanest solution, but a bit slow and resource intensive",
+    "dev1": "tsx watch --clear-screen=false repl.ts",
+    "//dev2": "node.tsx: like tsx, but clears the screen so less good",
+    "dev2": "node --import tsx --watch repl.ts"
+  },
+  "dependencies": {
+    "typescript": "^5.9.3"
+  }
+}
